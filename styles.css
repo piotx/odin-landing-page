@@ -1,0 +1,252 @@
+ /** {
+  outline: 1px solid red;
+} */
+
+/* =============================== */
+/* || 1. Variables                   */
+/* =============================== */
+
+:root {
+  --color-background: #1F2937;
+  --primary-color: #F9FAF8;
+  --secondary-color: #E5E7EB;
+  --button-color: #3882F6;
+  --margin-primary: 60px;
+  --illustration-size: 160px;
+  --gap_between_items: 50px;
+  --number-of-items: 4;
+  --sections-diff-width: var(--illustration-size); /* difference in page width between hero section (section one) and info section (section two) */
+  /* calulate page width based on size of illustrations + gap between illustrations + sections_diff_width */
+  /* --page-width: calc(var(--gap_between_items)*(var(--number-of-items)-1))+var(--number-of-items)*var(--illustration-size)+var(--sections-diff-width); */
+  /* page-width divided by 2 - gap/2: 445px-25px=420px.   */
+  --page-width: 890px;
+  --page-width-half: 420px;
+}
+
+/* =============================== */
+/* || 2. Global Styles             */
+/* =============================== */
+
+* {
+  margin: 0;
+  font-family: Roboto, Sans-Serif;
+}
+
+/* =============================== */
+/* || 3. Layout                    */
+/* =============================== */
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+#header_id {
+  width: 890px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+}
+
+#header-logo {
+  display: flex;
+  /* margin: 0 right; */
+  margin-right: auto;
+}
+
+.section_one {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  flex-basis: 250px;
+  gap: var(--gap_between_items);
+}
+
+.container-half-page {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  flex-basis: var(--page-width-half);
+}
+
+h2 {
+  text-align: center;
+  margin: 30px;
+}
+
+.infos {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: var(--gap_between_items);
+}
+
+.info {
+  flex-basis: var(--illustration-size);
+}
+
+#placeholder {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer {
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#quote-section {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+#quote {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 780px;
+  min-height: 250px;
+}
+
+#thor {
+  display: flex;
+  justify-content: flex-end;
+}
+
+#section-action {
+  display: flex;
+  justify-content: center;
+}
+
+#container-action {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  min-width: var(--page-width);
+  height: 110px;
+  margin-bottom: 20px;
+}
+
+#button-bottom {
+  flex-grow: 0;
+}
+
+/* =============================== */
+/* || 4. Typography                */
+/* =============================== */
+
+#header-logo {
+  font-size: 24px;
+  color: var(--primary-color);
+}
+
+.secondary-text {
+  font-size: 18px;
+  color: var(--secondary-color);
+}
+
+h1 {
+  font-size: 48px;
+  color: var(--primary-color);
+  font-weight: 900;
+}
+
+h2 {
+  font-size: 36px;
+  color: var(--color-background);
+  font-weight: 900;
+}
+
+footer {
+  color: var(--secondary-color);
+}
+
+.quote-text {
+  font-size: 36px;
+  font-weight: 300;
+  font-style: italic;
+  color: var(--color-background);
+}
+
+#thor {
+  font-size: 22px;
+  font-weight: 900;
+}
+
+#action-call {
+  color: var(--primary-color);
+  font-size: 22px;
+}
+
+/* =============================== */
+/* || 5. Style (Components)        */
+/* =============================== */
+
+header, .section_one {
+  background-color: var(--color-background);
+}
+
+.illustration {
+  height: var(--illustration-size);
+  width: var(--illustration-size);
+  border-color: var(--button-color);
+  border-width: 3px;
+  border-style: solid;
+  background-color: transparent;
+  border-radius: 10%;
+}
+
+button {
+  background: var(--button-color);
+  border-radius: 5px;
+  border-color: var(--button-color);
+  border-width: 1px;
+  padding: 5px 20px;
+  color: var(--primary-color);
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+#placeholder {
+  width: calc(var(--page-width-half)-25); /* half page - (30px : 2); gap = 30px */
+  height: 210px;
+  background: grey;
+  text-align: center;
+}
+
+footer {
+  background: var(--color-background);
+}
+
+#quote-section {
+  background: var(--secondary-color);
+}
+
+#container-action {
+  background: var(--button-color)
+}
+
+#button-bottom {
+  border-color: white;
+  border-width: 1px;
+  border-style:solid ;
+}
+
+ /* header, .section_one {
+  width: 80%;      
+  max-width: 1200px; 
+  margin: 0 auto; 
+} */
